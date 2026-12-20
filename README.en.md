@@ -113,4 +113,4 @@ Preserve provenance for new references. Describe the references and generation m
 
 This project studies visible illustration traits in scanned Charlie 9 samples. It does not establish illustrator attribution or a uniform style across every volume, and is not an official project.
 
-Code and original documentation are released under the [MIT license](LICENSE). Reference scans, photographs, and generated examples are excluded from this software license. Scans and reference crops belong to their respective rights holders. See [third-party notices](THIRD_PARTY_NOTICES.md) for details.
+Code and original documentation are released under the [MITNC-1.0 license](LICENSE). Reference scans, photographs, and generated examples are excluded from this software license. Scans and reference crops belong to their respective rights holders. See [third-party notices](THIRD_PARTY_NOTICES.md) for details.
